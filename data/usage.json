@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "time": "01:54",
-    "task": "morning",
-    "task_label": "朝の分析",
-    "model": "claude-opus-4-8",
-    "input_tokens": 15263,
-    "output_tokens": 2520,
-    "cost_usd": 0.139315
-  },
-  {
-    "date": "2026-11-04",
-    "time": "14:46",
-    "task": "evening",
-    "task_label": "夕方サマリー",
-    "model": "claude-haiku-4-5-20251001",
-    "input_tokens": 4737,
-    "output_tokens": 530,
-    "cost_usd": 0.00591
-  },
-  {
     "date": "2026-11-05",
     "time": "02:00",
     "task": "morning",
@@ -438,5 +418,15 @@
     "input_tokens": 16116,
     "output_tokens": 3498,
     "cost_usd": 0.16803
+  },
+  {
+    "date": "2026-12-04",
+    "time": "10:56",
+    "task": "morning",
+    "task_label": "朝の分析",
+    "model": "claude-opus-4-8",
+    "input_tokens": 16326,
+    "output_tokens": 1653,
+    "cost_usd": 0.122955
   }
 ]
