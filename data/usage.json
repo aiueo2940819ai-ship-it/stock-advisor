@@ -408,5 +408,15 @@
     "input_tokens": 15937,
     "output_tokens": 4686,
     "cost_usd": 0.196835
+  },
+  {
+    "date": "2026-12-21",
+    "time": "15:56",
+    "task": "evening",
+    "task_label": "夕方サマリー",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 4746,
+    "output_tokens": 504,
+    "cost_usd": 0.005813
   }
 ]
