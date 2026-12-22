@@ -418,5 +418,15 @@
     "input_tokens": 4746,
     "output_tokens": 504,
     "cost_usd": 0.005813
+  },
+  {
+    "date": "2026-12-22",
+    "time": "03:01",
+    "task": "morning",
+    "task_label": "朝の分析",
+    "model": "claude-opus-4-8",
+    "input_tokens": 15417,
+    "output_tokens": 2500,
+    "cost_usd": 0.139585
   }
 ]
